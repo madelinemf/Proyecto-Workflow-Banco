@@ -1,0 +1,20 @@
+UserViewSet.list FORCED called
+UserDetailSerializer: admin -> Administrador
+UserDetailSerializer: carlos -> Cliente
+UserDetailSerializer: maria -> Cliente
+UserDetailSerializer: luis -> Cliente
+UserViewSet.list FORCED called
+UserDetailSerializer: admin -> Administrador
+UserDetailSerializer: carlos -> Cliente
+UserDetailSerializer: maria -> Cliente
+UserDetailSerializer: luis -> Cliente
+UserViewSet.list FORCED called
+UserDetailSerializer: admin -> Administrador
+UserDetailSerializer: carlos -> Cliente
+UserDetailSerializer: maria -> Cliente
+UserDetailSerializer: luis -> Cliente
+UserViewSet.list FORCED called
+UserDetailSerializer: admin -> Administrador
+UserDetailSerializer: carlos -> Cliente
+UserDetailSerializer: maria -> Cliente
+UserDetailSerializer: luis -> Cliente

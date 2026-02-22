@@ -1,0 +1,149 @@
+/* src/components/Login/Login.css */
+@import url('https://fonts.googleapis.com/css2?family=Grand+Hotel&family=Roboto:wght@300;400;500;700&display=swap');
+
+body {
+  background-color: #fafafa;
+  /* Fondo claro/crema suave */
+  color: #262626;
+}
+
+.login-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: #fafafa;
+}
+
+.login-container {
+  background: #ffffff;
+  border: 1px solid #dbdbdb;
+  padding: 40px;
+  width: 100%;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.login-title {
+  font-family: 'Grand Hotel', cursive;
+  font-size: 3rem;
+  color: #262626;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group {
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  background-color: #fafafa;
+  border: 1px solid #dbdbdb;
+  border-radius: 3px;
+  color: #262626;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.form-group input:focus {
+  border: 1px solid #a8a8a8;
+}
+
+.login-button {
+  width: 100%;
+  padding: 8px;
+  background-color: #0095f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.2s;
+}
+
+.login-button:hover:not(:disabled) {
+  background-color: #1877F2;
+}
+
+.login-button:disabled {
+  background-color: #b2dffc;
+  opacity: 1;
+  cursor: default;
+}
+
+/* Divisor OR */
+.separator {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.line {
+  flex-grow: 1;
+  height: 1px;
+  background-color: #dbdbdb;
+}
+
+.or-text {
+  margin: 0 15px;
+  color: #8e8e8e;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+/* Links secundaarios */
+.forgot-password {
+  margin-top: 20px;
+  font-size: 0.75rem;
+}
+
+.forgot-password a {
+  color: #00376b;
+  text-decoration: none;
+}
+
+.signup-box {
+  background: #ffffff;
+  border: 1px solid #dbdbdb;
+  padding: 20px;
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.signup-text {
+  color: #262626;
+}
+
+.signup-link {
+  color: #0095f6;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 5px;
+}
+
+.error-message {
+  color: #ed4956;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+  text-align: center;
+}

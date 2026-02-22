@@ -1,0 +1,6 @@
+username:   maria
+first_name: María
+last_name:  Pérez
+rol_nombre: Cliente
+is_active:  True
+rol_id:     3

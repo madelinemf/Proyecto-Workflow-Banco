@@ -1,0 +1,5 @@
+﻿Analyzing entidad_financiera...                                 
+
+   info - The import of 'package:flutter/foundation.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\features\auth\login_screen.dart:2:8 - unnecessary_import
+   info - Use of 'return' in a 'finally' clause - lib\features\solicitudes\solicitud_detail_screen.dart:39:21 - control_flow_in_finally
+
